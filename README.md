@@ -1,5 +1,7 @@
 # 🌐 Web Design - AF - Lucas de Moraes
 
+## 💻 Um repositório com tudo que foi desenvolvido na matéria WebDesign no período do segundo semestre.
+
 - 🔍 É importante citar que das entregas 1 a 6, foram adicionados dois arquivos, pois o grupos ainda não haviam feito a junção em um grupo apenas.
 
     Grupo 1 -- Lívia Lossavaro Arias, Lucas de Moraes.
