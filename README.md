@@ -1,5 +1,5 @@
 Aqui temos todas as aulas e suas entregas separadas por pastas.
-É importante citar que das entregas 1 a 6, foram adicionados dois arquivos, pois o grupos ainda não aviam feito a junção em um grupo apenas.
+É importante citar que das entregas 1 a 6, foram adicionados dois arquivos, pois o grupos ainda não haviam feito a junção em um grupo apenas.
 
 * Grupo 1 -- Lívia Lossavaro Arias, Lucas de Moraes.
 
