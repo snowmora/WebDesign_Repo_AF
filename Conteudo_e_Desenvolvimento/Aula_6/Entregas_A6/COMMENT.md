@@ -1,0 +1,1 @@
+Sobre o envio da atividade do Canvas: é possível ver dois documentos de projetos distintos, isso se deve ao fato de que os dois grupos não haviam se unificado como um. Então estaremos mandando os dois projetos como segunda tentativa.

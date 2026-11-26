@@ -1,0 +1,1 @@
+Parte escrita referente ao projeto apresentado na AC2 após atualizações e aperfeiçoamento do mesmo.

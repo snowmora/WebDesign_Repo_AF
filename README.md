@@ -1,10 +1,39 @@
-Aqui temos todas as aulas e suas entregas separadas por pastas.
-É importante citar que das entregas 1 a 6, foram adicionados dois arquivos, pois o grupos ainda não haviam feito a junção em um grupo apenas.
+# 🌐 Web Design - AF - Lucas de Moraes
 
-* Grupo 1 -- Lívia Lossavaro Arias, Lucas de Moraes.
+- 🔍 É importante citar que das entregas 1 a 6, foram adicionados dois arquivos, pois o grupos ainda não haviam feito a junção em um grupo apenas.
 
-* Grupo 2 -- Henrique Marques, Felipe Roris,Vinicius Tomeleri, Matheus Vitali.
+    Grupo 1 -- Lívia Lossavaro Arias, Lucas de Moraes.
 
-Após a aula 6 ambos se tornaram o mesmo grupo.
+    Grupo 2 -- Henrique Marques, Felipe Roris,Vinicius Tomeleri, Matheus Vitali.
 
-* Participantes -- Henrique Marques, Felipe Roris,Vinicius Tomeleri, Matheus Vitali, Lívia Lossavaro Arias, Lucas de Moraes.
+- 🤝 Após a aula 6 ambos se tornaram o mesmo grupo.
+
+    Participantes -- Henrique Marques, Felipe Roris,Vinicius Tomeleri, Matheus Vitali, Lívia Lossavaro Arias, Lucas de Moraes.
+
+    Assim, decidimos prosseguir com o projeto do Grupo 2 para AC2, AF e em diante. 
+
+## 📂 Arquivos e Organização
+
+- Neste repositório temos diversos componentes do projeto, todos separados por pastas como as aulas, entregas, o próprio projeto Arara&Brasa entre outros arquivos utilizados no projeto. 
+
+```text
+📁 Arara&Brasa_Conteudo/
+    📁 Arara&Brasa/
+    📁 AC2/
+    📁 AF/
+    📚 Arara_e_Brasa_Apresentação.pdf
+    📄 README.md
+📁 Conteudo_e_Desenvolvimento/
+    📁 Aula_1/
+        📁 Entregas_A1/
+            📁 Grupo_1/
+                📚 Atividade.pdf
+            📁 Grupo_2/
+                📚 Atividade.pdf
+            📄 README.md           
+        📚 Aula 01.pdf                 
+    📁 Aula_2/
+        📁 Entregas_A2/   
+        ...
+📄 README.md
+```
