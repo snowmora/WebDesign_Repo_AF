@@ -64,8 +64,11 @@ Para o desenvolvimento, foi utilizado diversas ferramentas e recursos em seu pro
 
 ## 🚀 Links
 
-- ⚡ Site posto ao ar via vercel: https://webdaf.vercel.app/.
+- ⚡ Site posto ao ar (Deploy via Vercel): 
+        https://webdaf.vercel.app/
 
-- 💬 Trello onde foi foi feito o registro de diversas etapas do desenvolvimento: https://trello.com/b/O2qKAQBR/web-design.
+- 💬 Trello onde foi foi feito o registro e separação de diversas etapas do desenvolvimento: 
+        https://trello.com/b/O2qKAQBR/web-design
 
-- 🎓 Repositório contendo mais detalhes da matéria de WebDesign, criado por nosso próprio professor Deivison Takatu: https://github.com/deivisontakatu/aula-web-design.
+- 🎓 Repositório contendo mais detalhes da matéria de WebDesign, criado por nosso próprio professor Deivison Takatu: 
+        https://github.com/deivisontakatu/aula-web-design
