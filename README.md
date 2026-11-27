@@ -29,8 +29,10 @@
 📁 Aulas_e_Entregas/
     📁 AC2/
         📚 Arara_e_Brasa_Apresentação.pdf
+        📄 README.md
     📁 AF/
         📚 Arara&Brasa_ParteEscrita_AF.pdf
+        📄 README.md
     📁 Aula_1/
         📁 Entregas_A1/
             📁 Grupo_1/
