@@ -14,18 +14,23 @@
 
     Assim, decidimos prosseguir com o projeto do Grupo 2 para AC2, AF e em diante. 
 
+
 ## 📂 Arquivos e Organização
 
 - Neste repositório temos diversos componentes do projeto, todos separados por pastas como as aulas, entregas, o próprio projeto Arara&Brasa entre outros arquivos utilizados no projeto. 
 
 ```text
-📁 Arara&Brasa_Conteudo/
+📁 Arara&Brasa_Projeto/
     📁 Arara&Brasa/
-    📁 AC2/
-    📁 AF/
-    📚 Arara_e_Brasa_Apresentação.pdf
+        📁 imgs/
+        📝 index.hmtl
+        ...
     📄 README.md
-📁 Conteudo_e_Desenvolvimento/
+📁 Aulas_e_Entregas/
+    📁 AC2/
+        📚 Arara_e_Brasa_Apresentação.pdf
+    📁 AF/
+        📚 Arara&Brasa_ParteEscrita_AF.pdf
     📁 Aula_1/
         📁 Entregas_A1/
             📁 Grupo_1/
@@ -39,3 +44,26 @@
         ...
 📄 README.md
 ```
+
+
+## 🛠️ Ferramentas Utilizadas
+
+Para o desenvolvimento, foi utilizado diversas ferramentas e recursos em seu processo como um todo, sendo as principais:
+
+| Categoria | Ferramentas |
+|------------|----------|
+| 💻 Editores de Código | VS Code e similares |
+| 🌐 Navegadores | Chrome, Firefox, Zen Browser |
+| 📦 Versionamento | Git |
+| ☁️ Hospedagem | GitHub, Vercel |
+| 💬 Organização | Trello, GitHub Discord, Google Meet |
+| 📖 Documentação | Diversas referências técnicas oficiais |
+
+
+## 🚀 Links
+
+- ⚡ Site posto ao ar via vercel: https://webdaf.vercel.app/.
+
+- 💬 Trello onde foi foi feito o registro de diversas etapas do desenvolvimento: https://trello.com/b/O2qKAQBR/web-design.
+
+- 🎓 Repositório contendo mais detalhes da matéria de WebDesign, criado por nosso próprio professor Deivison Takatu: https://github.com/deivisontakatu/aula-web-design.
