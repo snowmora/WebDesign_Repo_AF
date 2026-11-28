@@ -90,6 +90,9 @@ Para o desenvolvimento, foram utilizadas diversas ferramentas e recursos em seu 
 ## 💬 Trello onde foi feito o registro e separação de diversas etapas do desenvolvimento: 
 - https://trello.com/b/O2qKAQBR/web-design
 
+## 📖 Repositório em que o projeto Arara & Brasa foi desenvolvido (68 commits +):
+- https://github.com/marks2709/webdaf 
+
 ## 🎓 Repositório contendo mais detalhes da matéria de Web Design, criado por nosso próprio professor Deivison Takatu: 
 - https://github.com/deivisontakatu/aula-web-design
 
