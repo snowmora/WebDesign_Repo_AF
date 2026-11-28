@@ -105,3 +105,8 @@ Em seu terminal, basta executar o comando:
 git clone https://github.com/snowmora/WebDesign_Repo_AF
 ```
 Após o processo terminar, tudo estará pronto para ser explorado na pasta "WebDesign_Repo_AF/".
+
+---
+
+## 👤 Autor
+- Criado pelo aluno Lucas de Moraes como a Avaliação Final de Web Design.
