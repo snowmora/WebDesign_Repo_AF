@@ -85,16 +85,16 @@ Para o desenvolvimento, foram utilizadas diversas ferramentas e recursos em seu 
 
 # 🚀 Links
 
-## ⚡ Site posto ao ar (Deploy via Vercel): 
+### ⚡ Site posto ao ar (Deploy via Vercel): 
 - https://webdaf.vercel.app/
 
-## 💬 Trello onde foi feito o registro e separação de diversas etapas do desenvolvimento: 
+### 💬 Trello onde foi feito o registro e separação de diversas etapas do desenvolvimento: 
 - https://trello.com/b/O2qKAQBR/web-design
 
-## 📖 Repositório em que o projeto Arara & Brasa foi desenvolvido (68 commits +):
+### 📖 Repositório em que o projeto Arara & Brasa foi desenvolvido (68 commits +):
 - https://github.com/marks2709/webdaf 
 
-## 🎓 Repositório contendo mais detalhes da matéria de Web Design, criado por nosso próprio professor Deivison Takatu: 
+### 🎓 Repositório contendo mais detalhes da matéria de Web Design, criado por nosso próprio professor Deivison Takatu: 
 - https://github.com/deivisontakatu/aula-web-design
 
 ---
