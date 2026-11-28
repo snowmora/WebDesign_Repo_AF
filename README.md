@@ -53,15 +53,16 @@ As duas pastas principais contêm seus respectivos conteúdos e arquivos README.
         📚 Arara&Brasa_ParteEscrita_AF.pdf
         📄 README.md
     📁 Aula_1/
-        📁 Entregas_A1/
+    📁 Aula_2/
+        📁 Entregas_A2/
             📁 Grupo_1/
                 📚 Atividade.pdf
             📁 Grupo_2/
                 📚 Atividade.pdf
             📄 README.md           
-        📚 Aula 01.pdf                 
-    📁 Aula_2/
-        📁 Entregas_A2/   
+        📚 Aula 02.pdf                 
+    📁 Aula_3/
+        📁 Entregas_A3/   
         ...
 📄 README.md
 ```
