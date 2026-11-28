@@ -78,7 +78,7 @@ Para o desenvolvimento, foram utilizadas diversas ferramentas e recursos em seu 
 | 🌐 Navegadores | Chrome, Firefox, Zen Browser |
 | 📦 Versionamento | Git |
 | ☁️ Hospedagem | GitHub, Vercel |
-| 💬 Organização | Trello, GitHub Discord, Google Meet |
+| 💬 Organização | Trello, GitHub, Discord, Google Meet |
 | 📖 Documentação | Diversas referências técnicas oficiais |
 
 ---
