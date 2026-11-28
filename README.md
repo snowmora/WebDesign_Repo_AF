@@ -40,30 +40,30 @@ As duas pastas principais contêm seus respectivos conteúdos e arquivos README.
 
 ```text
 📁 Arara&Brasa_Projeto/
-    📁 Arara&Brasa/
-        📁 imgs/
-        📝 index.hmtl
-        ...
-    📄 README.md
+ ├──📁 Arara&Brasa/
+ │   ├──📁 imgs/
+ │   ├──📝 index.hmtl
+ │   └── ...
+ └──📄 README.md
 📁 Aulas_e_Entregas/
-    📁 AC2/
-        📚 Arara_e_Brasa_Apresentação.pdf
-        📄 README.md
-    📁 AF/
-        📚 Arara&Brasa_ParteEscrita_AF.pdf
-        📄 README.md
-    📁 Aula_1/
-    📁 Aula_2/
-        📁 Entregas_A2/
-            📁 Grupo_1/
-                📚 Atividade.pdf
-            📁 Grupo_2/
-                📚 Atividade.pdf
-            📄 README.md           
-        📚 Aula 02.pdf                 
-    📁 Aula_3/
-        📁 Entregas_A3/   
-        ...
+ ├──📁 AC2/
+ │   ├──📚 Arara_e_Brasa_Apresentação.pdf
+ │   └──📄 README.md
+ ├──📁 AF/
+ │   ├──📚 Arara&Brasa_ParteEscrita_AF.pdf
+ │   └──📄 README.md
+ ├──📁 Aula_1/
+ ├──📁 Aula_2/
+ │   ├──📁 Entregas_A2/
+ │   │   ├──📁 Grupo_1/
+ │   │   │   └──📚 Atividade.pdf
+ │   │   ├──📁 Grupo_2/
+ │   │   │   └──📚 Atividade.pdf
+ │   │   └──📄 README.md           
+ │   └──📚 Aula 02.pdf                 
+ └──📁 Aula_3/
+     ├──📁 Entregas_A3/   
+     └── ...
 📄 README.md
 ```
 ---
